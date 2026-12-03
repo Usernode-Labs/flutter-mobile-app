@@ -65,7 +65,7 @@ app.*.map.json
 .env.production
 .env.*.backup
 service-account*.json
-AuthKey_*.p8
+*.p8
 
 # Environment-selected Firebase client identity (never source-controlled).
 /android/app/google-services.json
